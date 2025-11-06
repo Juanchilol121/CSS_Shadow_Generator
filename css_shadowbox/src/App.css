@@ -1,0 +1,242 @@
+/* - 1. Importación de Font - */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap');
+
+body {
+    font-family: 'Inter', sans-serif; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: #f8f9fa; 
+    color: #212529; 
+    margin: 0;
+    padding: 20px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+h1 {
+    color: #212529;
+    font-weight: 700; 
+    margin-bottom: 30px;
+}
+
+/* - 2. Main Layout - */
+.container {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 50px; 
+    max-width: 1000px;
+    width: 100%;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.controls {
+    flex: 1;
+    min-width: 300px;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px; 
+    border: 1px solid #dee2e6; 
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05); 
+}
+
+.output-preview {
+    flex: 1;
+    min-width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px; 
+}
+
+.shadow-box {
+    width: 250px; 
+    height: 250px;
+    background-color: #007bff; 
+    border-radius: 12px;
+    transition: box-shadow 0.1s ease-out;
+}
+
+/* - 3. Controles Especificos (sliders, botones, etc.) - */
+.control-group {
+    margin-bottom: 24px;
+}
+
+label {
+    display: block;
+    margin-bottom: 12px; 
+    font-weight: 500;
+    color: #495057;
+}
+
+/* Estilo de checkbox */
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    user-select: none; 
+}
+
+input[type="checkbox"] {
+    width: 1.15em;
+    height: 1.15em;
+    accent-color: #007bff; 
+    cursor: pointer;
+}
+
+/* Estilo del Slider */
+input[type="range"] {
+    width: 100%;
+    -webkit-appearance: none;
+    height: 6px;
+    background: #e9ecef; 
+    border-radius: 5px;
+    outline: none;
+    margin-top: 5px;
+}
+
+/* Estilo del "pulgar" del slider forr Chrome/Safari */
+input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: #007bff; 
+    cursor: pointer;
+    border: 3px solid #ffffff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.2s ease;
+}
+input[type="range"]::-webkit-slider-thumb:hover {
+    background: #0056b3; 
+}
+
+/* Estilo del "pulgar" del slider for Firefox */
+input[type="range"]::-moz-range-thumb {
+    width: 14px; 
+    height: 14px;
+    border-radius: 50%;
+    background: #007bff;
+    cursor: pointer;
+    border: 3px solid #ffffff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.2s ease;
+}
+input[type="range"]::-moz-range-thumb:hover {
+    background: #0056b3;
+}
+
+input[type="color"] {
+    width: 100%;
+    height: 40px;
+    border: 1px solid #dee2e6;
+    padding: 0;
+    background: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/*- 4. Área de Código y Botón - */
+textarea#cssCode {
+    width: 100%;
+    min-height: 90px;
+    padding: 15px;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    background-color: #f1f3f5; 
+    font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace;
+    font-size: 0.9em;
+    color: #343a40;
+    resize: vertical;
+    box-sizing: border-box; /* *importante* para q padding no rompa el ancho */
+}
+
+button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1em;
+    font-weight: 500;
+    width: 100%;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+button:active {
+    transform: scale(0.98); 
+}
+
+
+button.copied {
+    background-color: #28a745; 
+}
+button.copied:hover {
+    background-color: #218838;
+}
+
+
+.toggle-button {
+    background-color: #6c757d; /* gris neutro */
+    margin-bottom: -10px; 
+    width: auto;    
+    padding: 8px 16px; 
+    font-size: 0.9em;
+    font-weight: 500;
+}
+.toggle-button:hover {
+    background-color: #5a6268;
+}
+
+
+.shadow-text-preview {
+    width: 250px;
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.5rem; 
+    font-weight: 700;
+    color: #212529; 
+    background-color: #ffffff; 
+    border: 1px dashed #dee2e6; 
+    border-radius: 12px;
+    text-align: center;
+    padding: 10px;
+    box-sizing: border-box; /* Para q el padding no afecte el tamaño */
+    transition: text-shadow 0.1s ease-out;
+}
+
+
+.disabled-label {
+    color: #adb5bd !important; /* Color gris para deshabilitado */
+    cursor: not-allowed;
+}
+
+input[type="range"]:disabled {
+    cursor: not-allowed;
+}
+
+input[type="range"]:disabled::-webkit-slider-thumb {
+    background: #adb5bd;
+    cursor: not-allowed;
+}
+input[type="range"]:disabled::-moz-range-thumb {
+    background: #adb5bd;
+    cursor: not-allowed;
+}
+
+input[type="checkbox"]:disabled {
+    accent-color: #adb5bd;
+    cursor: not-allowed;
+}
