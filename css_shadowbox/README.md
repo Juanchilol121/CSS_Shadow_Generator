@@ -1,16 +1,29 @@
-# React + Vite
+# CSS Shadow Generator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a front-end utility built with React that allows designers and developers to visually create and fine-tune complex CSS box-shadow and text-shadow properties.
 
-Currently, two official plugins are available:
+The application provides a "live-preview" (on either a box or sample text) that updates in real-time as the user manipulates a set of intuitive sliders.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Core Features:
 
-## React Compiler
+Real-Time Preview: Instantly see the shadow effects as you adjust parameters.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Dual-Mode Functionality: A dedicated toggle switches the generator between box-shadow and text-shadow modes.
 
-## Expanding the ESLint configuration
+Smart UI (Conditional Rendering): The "Spread" and "Inset" controls are automatically disabled when in text-shadow mode, as those properties do not apply.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Complete Control: Sliders are available for X-offset, Y-offset, Blur Radius, Spread Radius, and Opacity, in addition to a full-spectrum color picker.
+
+"Copy to Clipboard" UX: The "Copy" button provides clean, non-disruptive visual feedback by changing its text to "Copied!" for 2 seconds, managed with the useEffect hook.
+
+## Technologies Demonstrated:
+
+React: Built as a modern single-page application.
+
+React Hooks: useState for managing the state of all sliders and UI modes, and useEffect for handling the "copied" button's timed feedback.
+
+JavaScript (ES6+): Logic for converting HEX color values to RGBA to properly apply the opacity slider.
+
+CSS3: Advanced styling for a clean UI, including custom-styled range inputs.
+
+## PROJECT BUILT BY JUAN MARCOS SANGIOVANNI
